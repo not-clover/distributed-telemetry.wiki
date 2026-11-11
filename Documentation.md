@@ -9,7 +9,7 @@
 
 ## Contributing & Git workflow
 
-## 1. The Workflow at a glance
+### 1. The Workflow at a glance
 
 ```
  Issue ──► Branch ──► Commits ──► Pull request ──► CI checks ──► Squash-merge ──► Sync
@@ -19,7 +19,7 @@
 Every change, however small, follows the same path. This is called **trunk-based development**: `main` (the "trunk") is always working, and all work happens on **short-lived branches** that are merged back. 
 
 
-## 2. Step by step to Contribute
+### 2. Step by step to Contribute
 
 ### Step 1: Start with an issue
 
@@ -89,7 +89,7 @@ git branch -d fix/34-rescope-cleanup   # delete the local branch (refuses if unm
 
 The issue closes and moves to **Done** on the board automatically.
 
-## 3. Conventional Commits
+### 3. Conventional Commits
 
 PR titles (and therefore the commits on `main`) follow this format:
 
@@ -125,7 +125,7 @@ Example: `feat(collector): stream KPI batches over gRPC`
 
 Because of squash-merging, **the PR title is what lands on `main`**, so the title is what gets checked. The commits *on your branch* can be informal.
 
-## 4. What happens automatically on a PR
+### 4. What happens automatically on a PR
 
 | What | Where it's configured | What it does |
 |---|---|---|
@@ -141,7 +141,7 @@ What happens **after** a merge to `main` (details on the CI/CD page): release-pl
 
 **Bots follow the same rules.** Dependabot opens weekly PRs (Saturdays) to update dependencies, with titles like `build(deps): …` and `ci(deps): …`. They go through the same checks and are squash-merged like any other PR.
 
-## 5. Issues, labels and the board
+### 5. Issues, labels and the board
 
 **Issue forms** (`.github/ISSUE_TEMPLATE/`): every issue uses one of four forms, so they all contain the information needed.
 
@@ -160,7 +160,7 @@ Blank issues are switched off (`config.yml`). Questions and ideas go to **Discus
 
 **The Project board** ("CellPulse Roadmap"): fields Status (Backlog → Todo → In progress → In review → Done), Sprint, Estimate, Priority (P0 highest to P3), Component. Views: Backlog, Sprint board, Roadmap. New issues are added automatically, and closing an issue moves it to Done.
 
-## 6. Files that define this workflow
+### 6. Files that define this workflow
 
 | File | Purpose |
 |---|---|
@@ -174,7 +174,7 @@ Blank issues are switched off (`config.yml`). Questions and ideas go to **Discus
 | `.gitignore` | files Git never tracks: venv, caches, test output, generated proto code, editor and C++ build folders |
 | `.pre-commit-config.yaml` | the checks that run at every `git commit` |
 
-## 7. Cheat sheet
+### 7. Cheat sheet
 
 ```bash
 git status                            # where am I, what's changed?
@@ -189,7 +189,7 @@ gh pr checks --watch                  # follow CI on the current PR
 gh pr view --web                      # open the PR in the browser
 ```
 
-## 8. Common problems
+### 8. Common problems
 
 | Problem | Cause | Fix |
 |---|---|---|
