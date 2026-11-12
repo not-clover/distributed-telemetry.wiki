@@ -73,7 +73,7 @@ This mix is deliberate: having different and wide spread faults allows the evalu
 - *Optimising Telecom Network Performance Through Data Analytics* (PRB vs throughput in real data): https://rstudio-pubs-static.s3.amazonaws.com/1433758_84ce2b88812945778a575f6782855d83.html
 - Telecomhall, *Understanding KPI correlation in LTE & 5G*: https://www.telecomhall.net/t/understanding-kpi-correlation-in-lte-5g-networks/36888
 - Telecom Italia Milan dataset, described in *Forecasting Mobile Traffic with Spatiotemporal Correlation*: https://arxiv.org/pdf/1907.10865
-- *Big Data Analytics for Wireless and Wired Network Design: A Survey*, section 2.1 (sleeping cells): https://arxiv.org/pdf/1802.01415
+- *Big Data Analytics for Wireless and Wired Network Design: A Survey*: https://arxiv.org/pdf/1802.01415
 - Chernogorov et al., *Sequence-based Detection of Sleeping Cell Failures in Mobile Networks*: https://arxiv.org/abs/1501.03935
 - NetSuite, *Telecom KPIs*: https://www.netsuite.com/portal/resource/articles/erp/telecom-kpis.shtml
 
