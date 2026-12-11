@@ -32,29 +32,6 @@ CellPulse compares three detectors:
 * Simulation lets us break cells on purpose and record a "ground truth" which helps in the evaluation of the model. The detector never sees the "ground truth" to avoid data leakage
 * Limitation: Simulated data can be easier than real world data. To better this limitation the models are also tested on the Numenta Anomaly Benchmark dataset
 
-## How it works (the journey of one measurement)
-  ```
-agent ──gRPC──► collector ◄──pulls── Prometheus ──► Grafana
-  │                                     │  ▲
-  │                                     ▼  │
-  │                                   detector
-  ▼                                     │
-ground truth ──────► evaluation ◄───────┘
-  ```
-
-1. Agent: A program that pretends to be a site. Every second it generates KPIs for each of its cells and packs them into a batch.
-2. Collector: Receives batches from all agents over gRPC. Both sides use an agreed data format defined in the .proto file.
-3. Prometheus: A ready-made database for numbers that change over time (time series). Every 5 seconds it pulls the latest numbers from the collector and stores them, building up the history.
-4. Grafana: Draws live dashboards from Prometheus 
-5. Detector: Reads the recent history from Prometheus and gives each cell an anomaly score (low --> high) and sends its results back so Grafana can show them.
-6. Evaluation: Separately compares the detector’s flags against the ground truth.
-
-Everything runs in Docker containers, so the whole system starts with one command on any computer.
-
-## How the detectors are graded
-* Precision: When it raised an alarm, was it right? (Of all alarms, how many were real faults?)
-* Recall: Of all the real faults, how many did it catch?
-* Detection delay: How quickly did it notice?
 
 ## How is CellPulse built
 * Research on 5G cells and how they produce KPIs and what constitutes a failed cell
